@@ -1,0 +1,20 @@
+# 系统与硬件条件：
+系统要求：Ubuntu 18.04.5
+
+CPU要求： 至少8核处理器 （本次使用cpu为 i7-10700）
+
+GPU要求：推荐使用图灵显卡（本次使用显卡为 RTX2060）
+
+内存要求：16G以上
+
+# 前期准备工作与注意事项
+1. 全新安装Ubuntu 18.04.5，安装语言为英文版，安装时选择“下载第三方软件”“安装额外驱动”两个选项，这样系统安装完成后，相应的驱动就都安装好了，无需再费事。
+
+2. 根据步骤，安装docker
+https://docs.docker.com/engine/install/ubuntu/
+
+3. 根据步骤，安装NVIDIA Docker
+https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html#docker
+
+4. 参照教程，配置docker国内镜像加速
+https://yeasy.gitbook.io/docker_practice/install/mirror
