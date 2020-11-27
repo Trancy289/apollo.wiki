@@ -18,3 +18,8 @@ https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.
 
 4. 参照教程，配置docker国内镜像加速
 https://yeasy.gitbook.io/docker_practice/install/mirror
+
+# 无硬件情况下使用本系统线下模型注意事项
+当执行cyber_recorder play -f docs/demo_guide/demo_3.5.record -l命令时出现cyber_recorder ：command not found 时使用此连接。 
+
+https://github.com/ApolloAuto/apollo/issues/6764#issuecomment-461277032
