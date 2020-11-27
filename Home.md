@@ -32,3 +32,4 @@ https://github.com/ApolloAuto/apollo/issues/6764#issuecomment-461277032
 命令行cd到Apollo根目录
 
 使用此代码进入Apollo：bash docker/scripts/dev_into.sh
+#本次测试未使用汽车，机器人，摄像头等额外硬件
