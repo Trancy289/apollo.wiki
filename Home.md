@@ -23,3 +23,11 @@ https://yeasy.gitbook.io/docker_practice/install/mirror
 当执行cyber_recorder play -f docs/demo_guide/demo_3.5.record -l命令时出现cyber_recorder ：command not found 时使用此连接。 
 
 https://github.com/ApolloAuto/apollo/issues/6764#issuecomment-461277032
+# 重启电脑后进入阿波罗步骤
+启动docker服务
+
+启动apollo镜像
+
+命令行cd到Apollo根目录
+
+使用此代码进入Apollo：bash docker/scripts/dev_into.sh
