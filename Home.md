@@ -63,7 +63,20 @@ git pull --rebase upstream master
 ```
 正式安装Apollo：
 ```
-
+cd apollo
+git checkout master
+echo "export APOLLO_ROOT_DIR=$(pwd)" >> ~/.bashrc  && source ~/.bashrc
+bash docker/scripts/dev_start.sh
+bash docker/scripts/dev_into.sh
+./apollo.sh build
+```
+运行Dreamview
+```
+./scripts/bootstrap.sh start
+离线测试指令：
+cd docs/demo_guide/
+python3 record_helper.py demo_3.5.record
+cyber_recorder play -f docs/demo_guide/demo_3.5.record -l
 ```
 # 无硬件情况下使用本系统线下模型注意事项
 当执行cyber_recorder play -f docs/demo_guide/demo_3.5.record -l命令时出现cyber_recorder ：command not found 时执行source cyber/setup.bash，此代码原连接。 
