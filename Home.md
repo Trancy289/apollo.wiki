@@ -12,7 +12,7 @@ GPU要求：推荐使用图灵显卡（本次使用显卡为 RTX2060）
 
 2. 根据步骤，安装docker
 https://docs.docker.com/engine/install/ubuntu/
-
+```
 $ sudo apt-get update
 
 $ sudo apt-get install \
@@ -25,15 +25,15 @@ $ sudo apt-get install \
 $ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
 
 $ sudo apt-key fingerprint 0EBFCD88
- ```
+
 $ sudo add-apt-repository \
    "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
    $(lsb_release -cs) \
    stable"
-```
+
  $ sudo apt-get update
  $ sudo apt-get install docker-ce docker-ce-cli containerd.io
-
+```
 测试代码：$ sudo docker run hello-world
 3. 根据步骤，安装NVIDIA Docker
 https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html#docker
