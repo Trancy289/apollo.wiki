@@ -94,7 +94,9 @@ docker ps -a
 docker start 容器ID
 ```
 命令行cd到Apollo根目录
-
-使用此代码进入Apollo：bash docker/scripts/dev_into.sh
+```
+使用此代码进入Apollo
+bash docker/scripts/dev_into.sh
+```
 #服务器开启dreamview后,可以在其他终端使用浏览器打开dreamview，网址：服务器IP:8888
 # 本次测试未使用汽车，机器人，摄像头等额外硬件
