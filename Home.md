@@ -21,7 +21,7 @@ https://yeasy.gitbook.io/docker_practice/install/mirror
 # apollo安装过程请参照百度Apollo官方github文档。https://github.com/ApolloAuto/apollo
 
 # 无硬件情况下使用本系统线下模型注意事项
-当执行cyber_recorder play -f docs/demo_guide/demo_3.5.record -l命令时出现cyber_recorder ：command not found 时使用此连接。 
+当执行cyber_recorder play -f docs/demo_guide/demo_3.5.record -l命令时出现cyber_recorder ：command not found 时执行source cyber/setup.bash，此代码原连接。 
 
 https://github.com/ApolloAuto/apollo/issues/6764#issuecomment-461277032
 # 重启电脑后进入阿波罗步骤
