@@ -84,9 +84,15 @@ cyber_recorder play -f docs/demo_guide/demo_3.5.record -l
 https://github.com/ApolloAuto/apollo/issues/6764#issuecomment-461277032
 # 重启电脑后进入阿波罗步骤
 启动docker服务
-
-启动apollo镜像
-
+```
+ systemctl start docker
+```
+启动apollo容器
+```
+查看容器
+docker ps -a
+docker start 容器ID
+```
 命令行cd到Apollo根目录
 
 使用此代码进入Apollo：bash docker/scripts/dev_into.sh
