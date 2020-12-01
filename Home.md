@@ -50,8 +50,21 @@ $ sudo docker run --rm --gpus all nvidia/cuda:11.0-base nvidia-smi
 
 4. 参照教程，配置docker国内镜像加速
 https://yeasy.gitbook.io/docker_practice/install/mirror
-# apollo安装过程请参照百度Apollo官方github文档。https://github.com/ApolloAuto/apollo
+#Apollo安装步骤 
+apollo安装过程请参照百度Apollo官方github文档。https://github.com/ApolloAuto/apollo
+```
+使用码云下载方法：
+在GitHub上创建了Apollo存储库。通过单击Apollo的Github页面右上角的“ Fork”按钮， 然后按照此处的说明进行操作。
+git clone https://gitee.com/ApolloAuto/apollo.git
+git remote set-url origin git@github.com:YOUR_GITHUB_USERNAME/apollo.git
+git remote add upstream https://github.com/ApolloAuto/apollo.git
+git remote -v
+git pull --rebase upstream master
+```
+正式安装Apollo：
+```
 
+```
 # 无硬件情况下使用本系统线下模型注意事项
 当执行cyber_recorder play -f docs/demo_guide/demo_3.5.record -l命令时出现cyber_recorder ：command not found 时执行source cyber/setup.bash，此代码原连接。 
 
