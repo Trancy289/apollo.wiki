@@ -35,6 +35,7 @@ $ sudo add-apt-repository \
  $ sudo apt-get install docker-ce docker-ce-cli containerd.io
 ```
 测试代码：$ sudo docker run hello-world
+
 3. 根据步骤，安装NVIDIA Docker，参考文档：
 https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html#docker
 ```
