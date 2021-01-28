@@ -4,9 +4,7 @@
 （1）下载地址：
 https://developer.nvidia.com/cuda-10.2-download-archive?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1804&target_type=runfilelocal
 
-（2）安装：
-
-指令：
+（2）安装指令：
 ```
 sudo sh cuda_<version>.run  //在安装界面中取消驱动下载
 ```
