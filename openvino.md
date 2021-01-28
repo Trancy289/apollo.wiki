@@ -48,6 +48,15 @@ cmake -D CMAKE_BUILD_TYPE=Release -D OPENCV_GENERATE_PKGCONFIG=YES -D CMAKE_INST
 make -j4
 sudo make install
 ```
+(3)环境配置：
+```
+sudo gedit /etc/ld.so.conf.d/opencv.conf 
+文件末尾添加：/usr/local/lib
+ 
+执行如下命令使得刚才的配置路径生效
+sudo ldconfig  
+
+```
 # 安装openvino：
 解压openvino压缩包后运行simple_install.sh一键安装脚本。
 # 安装TensorRT：
