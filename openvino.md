@@ -6,6 +6,19 @@ https://developer.nvidia.com/cuda-10.2-download-archive?target_os=Linux&target_a
 
 （2）安装：
 
+指令：
+```
+sudo sh cuda_<version>.run  //在安装界面中取消驱动下载
+```
+（3）环境配置：
+```
+sudo vim ~/.bashrc
+$ export PATH=/usr/local/cuda-10.1/bin:/usr/local/cuda-10.2/NsightCompute-2019.5.0${PATH:+:${PATH}}
+$ export LD_LIBRARY_PATH=/usr/local/cuda-10.2/lib64\
+                         ${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
+source ~/.bashrc
+```
+
 # 强烈建议使用官方文档，本文指令可作为参考且都是出自官方文档
 # 前期准备工作与注意事项
 1. 全新安装Ubuntu 18.04.5，安装语言为英文版，安装时选择“下载第三方软件”“安装额外驱动”两个选项，这样系统安装完成后，相应的驱动就都安装好了，无需再费事。
