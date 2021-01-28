@@ -18,7 +18,18 @@ $ export LD_LIBRARY_PATH=/usr/local/cuda-10.2/lib64\
                          ${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
 source ~/.bashrc
 ```
+## 2.按装cudnn8：
+（1）下载地址：
+https://developer.nvidia.com/rdp/cudnn-download
 
+ (2) 配置cudnn：
+```
+sudo cp cuda/include/* /usr/local/cuda-10.1/include
+sudo cp cuda/lib64/libcudnn* /usr/local/cuda-10.1/lib64
+sudo chmod a+r /usr/local/cuda-10.1/include/cudnn.h 
+sudo chmod a+r /usr/local/cuda-10.1/lib64/libcudnn*
+```
+ 
 # 强烈建议使用官方文档，本文指令可作为参考且都是出自官方文档
 # 前期准备工作与注意事项
 1. 全新安装Ubuntu 18.04.5，安装语言为英文版，安装时选择“下载第三方软件”“安装额外驱动”两个选项，这样系统安装完成后，相应的驱动就都安装好了，无需再费事。
