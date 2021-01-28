@@ -20,7 +20,7 @@ export LD_LIBRARY_PATH=/usr/local/cuda-10.2/lib64\
 保存，执行如下命令使得配置生效
 source ~/.bashrc
 ```
-## 2.按装cudnn8：
+## 2.安装cudnn8：
 （1）下载地址：
 https://developer.nvidia.com/rdp/cudnn-download
 
