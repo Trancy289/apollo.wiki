@@ -75,3 +75,33 @@ source /etc/bash.bashrc
 # 安装openvino：
 解压openvino压缩包后运行simple_install.sh一键安装脚本。
 # 安装TensorRT：
+## 安装TensorRT SDK 7.1
+（1）下载路径：
+https://developer.nvidia.com/nvidia-tensorrt-7x-download
+（2）安装
+```
+tar -xvzf TensorRT-7.1.3.4.Ubuntu-18.04.x86_64-gnu.cuda-10.2.cudnn8.0.tar.gz
+```
+## 安装TensorRT 7.1实用库的源代码并编译安装
+```
+git clone -b release/7.1 https://github.com/nvidia/TensorRT TensorRT
+cd TensorRT
+git submodule update --init --recursive
+
+# 创建用于编译的目录
+mkdir build
+
+# 进入编译目录
+cd build
+
+# 生成Makefile
+cmake .. -DTRT_LIB_DIR=$TRT_RELEASE/lib -DTRT_OUT_DIR=`pwd`/out -DCUDA_VERSION=10.2
+
+# 开始多线程编译
+# 编译完成后，生成的文件都在~/repos/TensorRT/build/out中
+make -j$(nproc)
+
+# 将生成的库文件复制到$TRT_RELEASE/lib目录下
+# 将生成的可执行文件复制到$TRT_RELEASE/bin目录下
+make install
+```
