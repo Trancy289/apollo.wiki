@@ -78,6 +78,7 @@ source /etc/bash.bashrc
 ## 安装TensorRT SDK 7.1
 （1）下载路径：
 https://developer.nvidia.com/nvidia-tensorrt-7x-download
+
 （2）安装
 ```
 tar -xvzf TensorRT-7.1.3.4.Ubuntu-18.04.x86_64-gnu.cuda-10.2.cudnn8.0.tar.gz
