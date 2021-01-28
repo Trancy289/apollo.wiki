@@ -34,3 +34,16 @@ sudo chmod a+r /usr/local/cuda-10.1/lib64/libcudnn*
 https://github.com/opencv/opencv/releases/tag/4.2.0
 
 (2) 安装：
+```
+依赖包：
+sudo apt-get install cmake libgtk2.0-dev pkg-config libavcodec-dev libavformat-dev libswscale-dev
+sudo apt-get install libtbb2 libtbb-dev libjpeg-dev libpng-dev libtiff5-dev libdc1394-22-dev  # 处理图像所需的包
+sudo apt-get install libavcodec-dev libavformat-dev libswscale-dev libv4l-dev liblapacke-dev
+sudo apt-get install libxvidcore-dev libx264-dev      # 处理视频所需的包
+sudo apt-get install ffmpeg
+```
+```
+进入opencv源码目录，创建build 目录,cd build 运行
+cmake -D CMAKE_BUILD_TYPE=Release -D OPENCV_GENERATE_PKGCONFIG=YES -D CMAKE_INSTALL_PREFIX=/usr/local  -D WITH_GTK=ON 
+
+```
