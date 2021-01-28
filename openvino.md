@@ -13,9 +13,11 @@ sudo sh cuda_<version>.run  //在安装界面中取消驱动下载
 （3）环境配置：
 ```
 sudo vim ~/.bashrc
-$ export PATH=/usr/local/cuda-10.1/bin:/usr/local/cuda-10.2/NsightCompute-2019.5.0${PATH:+:${PATH}}
-$ export LD_LIBRARY_PATH=/usr/local/cuda-10.2/lib64\
+末尾添加
+export PATH=/usr/local/cuda-10.1/bin:/usr/local/cuda-10.2/NsightCompute-2019.5.0${PATH:+:${PATH}}
+export LD_LIBRARY_PATH=/usr/local/cuda-10.2/lib64\
                          ${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
+保存，执行如下命令使得配置生效
 source ~/.bashrc
 ```
 ## 2.按装cudnn8：
@@ -24,10 +26,10 @@ https://developer.nvidia.com/rdp/cudnn-download
 
  (2) 配置cudnn：
 ```
-sudo cp cuda/include/* /usr/local/cuda-10.1/include
-sudo cp cuda/lib64/libcudnn* /usr/local/cuda-10.1/lib64
-sudo chmod a+r /usr/local/cuda-10.1/include/cudnn.h 
-sudo chmod a+r /usr/local/cuda-10.1/lib64/libcudnn*
+sudo cp cuda/include/* /usr/local/cuda-10.2/include
+sudo cp cuda/lib64/libcudnn* /usr/local/cuda-10.2/lib64
+sudo chmod a+r /usr/local/cuda-10.2/include/cudnn.h 
+sudo chmod a+r /usr/local/cuda-10.2/lib64/libcudnn*
 ```
 # 安装opencv4.2
 (1) 下载地址：
@@ -45,7 +47,9 @@ sudo apt-get install ffmpeg
 ```
 进入opencv源码目录，创建build 目录,cd build 运行
 cmake -D CMAKE_BUILD_TYPE=Release -D OPENCV_GENERATE_PKGCONFIG=YES -D CMAKE_INSTALL_PREFIX=/usr/local  -D WITH_GTK=ON 
+
 make -j4
+
 sudo make install
 ```
 (3)环境配置：
