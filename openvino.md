@@ -48,3 +48,6 @@ cmake -D CMAKE_BUILD_TYPE=Release -D OPENCV_GENERATE_PKGCONFIG=YES -D CMAKE_INST
 make -j4
 sudo make install
 ```
+# 安装openvino：
+解压openvino压缩包后运行simple_install.sh一键安装脚本。
+# 安装TensorRT：
