@@ -45,5 +45,6 @@ sudo apt-get install ffmpeg
 ```
 进入opencv源码目录，创建build 目录,cd build 运行
 cmake -D CMAKE_BUILD_TYPE=Release -D OPENCV_GENERATE_PKGCONFIG=YES -D CMAKE_INSTALL_PREFIX=/usr/local  -D WITH_GTK=ON 
-
+make -j4
+sudo make install
 ```
