@@ -2,7 +2,7 @@
 版本要求：cuda-10.2，cudnn8
 ## 1.按装cuda-10.2：
 （1）下载地址：
-
+https://developer.nvidia.com/cuda-10.2-download-archive?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1804&target_type=runfilelocal
 # 强烈建议使用官方文档，本文指令可作为参考且都是出自官方文档
 # 前期准备工作与注意事项
 1. 全新安装Ubuntu 18.04.5，安装语言为英文版，安装时选择“下载第三方软件”“安装额外驱动”两个选项，这样系统安装完成后，相应的驱动就都安装好了，无需再费事。
