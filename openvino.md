@@ -1,6 +1,6 @@
 # 安装cuda和cudnn：
 版本要求：cuda-10.2，cudnn8
-## 1.按装cuda-10.2：
+## 1.安装cuda-10.2：
 （1）下载地址：
 https://developer.nvidia.com/cuda-10.2-download-archive?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1804&target_type=runfilelocal
 
