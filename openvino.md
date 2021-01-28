@@ -56,6 +56,17 @@ sudo gedit /etc/ld.so.conf.d/opencv.conf
 执行如下命令使得刚才的配置路径生效
 sudo ldconfig  
 
+配置bash
+sudo gedit /etc/bash.bashrc  
+
+在最末尾添加
+
+PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/usr/local/lib/pkgconfig  
+export PKG_CONFIG_PATH  
+
+保存，执行如下命令使得配置生效
+
+source /etc/bash.bashrc  
 ```
 # 安装openvino：
 解压openvino压缩包后运行simple_install.sh一键安装脚本。
