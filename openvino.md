@@ -95,7 +95,7 @@ mkdir build
 cd build
 
 # 生成Makefile
-cmake .. -DTRT_LIB_DIR=$TRT_RELEASE/lib -DTRT_OUT_DIR=`pwd`/out -DCUDA_VERSION=10.2
+cmake .. -DTRT_LIB_DIR=<TensorRT SDK DIR>/lib -DTRT_OUT_DIR=`pwd`/out -DCUDA_VERSION=10.2
 
 # 开始多线程编译
 # 编译完成后，生成的文件都在~/repos/TensorRT/build/out中
