@@ -79,10 +79,6 @@ cd docs/demo_guide/
 python3 record_helper.py demo_3.5.record
 cyber_recorder play -f docs/demo_guide/demo_3.5.record -l
 ```
-# 无硬件情况下使用本系统线下模型注意事项
-当执行cyber_recorder play -f docs/demo_guide/demo_3.5.record -l命令时出现cyber_recorder ：command not found 时执行source cyber/setup.bash，此代码原连接。 
-
-https://github.com/ApolloAuto/apollo/issues/6764#issuecomment-461277032
 # 重启电脑后进入阿波罗步骤
 启动docker服务
 ```
@@ -100,4 +96,10 @@ docker start 容器ID
 bash docker/scripts/dev_into.sh
 ```
 # 服务器开启dreamview后,可以在其他终端使用浏览器打开dreamview，网址：服务器IP:8888
+# 注意事项
+1. 当执行cyber_recorder play -f docs/demo_guide/demo_3.5.record -l命令时出现cyber_recorder ：command not found 时执行source cyber/setup.bash，此代码原连接。 
+
+https://github.com/ApolloAuto/apollo/issues/6764#issuecomment-461277032
+
+2. 显卡驱动使用最新版本，否则报错。
 # 本次测试未使用汽车，机器人，摄像头等额外硬件
